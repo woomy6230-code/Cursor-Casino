@@ -1,0 +1,7 @@
+<svg width="320" height="84" viewBox="0 0 320 84" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="1.5" y="1.5" width="317" height="81" rx="14.5" fill="#0D1325" stroke="#27314A" stroke-width="3"/>
+  <path d="M28 18H56L68 35L42 66L16 35L28 18Z" fill="#F7C948"/>
+  <path d="M28 18L42 35L56 18M16 35H68M42 35V66" stroke="#111827" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="84" y="38" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="800">Diamond Casino</text>
+  <text x="84" y="60" fill="#F7C948" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2">PREMIUM GAMING</text>
+</svg>

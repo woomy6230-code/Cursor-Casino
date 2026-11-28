@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cursor Casino Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Cursor Casino</h1>
+        <p class="subtitle">Demo Version - Kein Echtgeld</p>
+      </div>
+      <nav>
+        <a href="#game">Spiel</a>
+        <a href="#profile">Profil</a>
+        <a href="#leaderboard">Leaderboard</a>
+      </nav>
+    </header>
+
+    <main class="layout">
+      <section id="game" class="card game-card">
+        <h2>Slot Machine</h2>
+        <p>Setze Coins und drehe die Walzen.</p>
+
+        <div class="wallet-row">
+          <span>Guthaben:</span>
+          <strong id="balance">0</strong>
+        </div>
+
+        <div class="bet-row">
+          <label for="bet">Einsatz</label>
+          <input id="bet" type="number" min="10" step="10" value="50" />
+        </div>
+
+        <div class="reels" id="reels">
+          <div class="reel">🍒</div>
+          <div class="reel">⭐</div>
+          <div class="reel">💎</div>
+        </div>
+
+        <div class="actions">
+          <button id="spinBtn">Spin</button>
+          <button id="resetBtn" class="ghost">Reset Demo</button>
+        </div>
+
+        <p id="message" class="message">Willkommen im Demo Casino.</p>
+      </section>
+
+      <section id="profile" class="card">
+        <h2>Profil</h2>
+        <div class="stats">
+          <div><span>Spins:</span><strong id="spins">0</strong></div>
+          <div><span>Gewinne:</span><strong id="wins">0</strong></div>
+          <div><span>Verluste:</span><strong id="losses">0</strong></div>
+          <div><span>Bestes Guthaben:</span><strong id="bestBalance">0</strong></div>
+        </div>
+
+        <h3>Spiel-Historie</h3>
+        <ul id="history" class="history"></ul>
+      </section>
+
+      <section id="leaderboard" class="card">
+        <h2>Leaderboard (Demo)</h2>
+        <p class="small">Lokale Rangliste mit fiktiven Spielern + dir.</p>
+        <ol id="leaderboardList" class="leaderboard-list"></ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>Nur zu Lern- und Demo-Zwecken. Keine Echtgeldfunktionen.</p>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
